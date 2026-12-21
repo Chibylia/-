@@ -180,7 +180,7 @@ public class FunnyMobs implements ModInitializer {
         add(Turtle.class, "Черепаха",
             s("Я не тормоз, я вдумчивый.", "Торопиться некуда, сука.", "Приходи через час, я только вылупилась."),
             s("Ты ударил СТАРУЮ черепаху?!", "Больно же, блядь!", "Я тебя медленно, но верно найду."),
-            MobEffects.MOVEMENT_SLOWDOWN, 5, 0, MobEffects.MOVEMENT_SLOWDOWN, 8, 1, Items.SCUTE);
+            MobEffects.MOVEMENT_SLOWDOWN, 5, 0, MobEffects.MOVEMENT_SLOWDOWN, 8, 1, Items.TURTLE_SCUTE);
         add(PolarBear.class, "Белый медведь",
             s("Я белый. Ты тоже побелеешь, если не отойдёшь.", "Дай рыбу, мудак, или съем тебя.", "Холодно, блядь. Согрей."),
             s("РРРРР, ты охуел?!", "Я тебя закопаю в сугроб, сука!", "Белый медведь злой, понял?!"),
