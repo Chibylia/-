@@ -7,7 +7,7 @@ import net.minecraft.resources.ResourceLocation;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-public class FunnyChicken implements ModInitializer {
+public class FunnyChickenMod implements ModInitializer {
 	public static final String MOD_ID = "funny-chicken";
 
 	// This logger is used to write text to the console and the log file.
