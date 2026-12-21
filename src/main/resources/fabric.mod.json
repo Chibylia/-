@@ -6,8 +6,11 @@
   "description": "Курицы теперь имеют своё мнение.",
   "environment": "*",
   "entrypoints": {
-    "main": ["com.example.funnychicken.FunnyChickenMod"]
-  },
+  "main": [
+    "com.example.funnychicken.FunnyChickenMod",
+    "com.example.funnychicken.FunnyMobs"
+  ]
+}
   "depends": {
     "fabricloader": ">=0.15.0",
     "minecraft": "~1.21.1",
